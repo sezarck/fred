@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Certificats - DJIOGAP NKENANG FRED KYLIAN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive-improvements.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo-area">
+                <img src="profil.jpg" alt="Fred Kylian" class="nav-avatar">
+                <div class="logo">FRED KYLIAN</div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">ACCUEIL</a></li>
+                    <li><a href="index.html#competences">COMPÉTENCES</a></li>
+                   <li><a href="index.html#projects">PROJETS</a></li> 
+                    <li><a href="index.html#apropos">À PROPOS</a></li>
+                    <li><a href="index.html#contact" class="btn-contact-nav">CONTACT</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <div class="hero-content">
+            <span class="status-badge">• MES CERTIFICATIONS</span>
+            <h1>
+                <span class="text-white">Mes </span><br>
+                <span class="text-green">Certificats</span>
+            </h1>
+            <h3>Formation professionnelle certifiée</h3>
+            <p>
+                Découvrez mes certifications en design graphique, infographie et outils bureautiques qui attestent de mes compétences et de mon engagement dans l'apprentissage continu.
+            </p>
+            <div class="hero-btns">
+                <a href="index.html#contact" class="btn btn-green">Me contacter</a>
+                <a href="index.html" class="btn btn-outline">Retour à l'accueil</a>
+            </div>
+        </div>
+        <div class="hero-images-container">
+            <img src="profil.jpg" alt="Fred Kylian" class="hero-big-photo">
+        </div>
+    </section>
+
+    <section id="certificats-section" class="container section">
+        <h2 class="text-green">Mes Certificats Professionnels</h2>
+        
+        <div class="certificates-grid">
+            <div class="certificate-card">
+                <div class="certificate-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h3>Cisco CCNA</h3>
+                <p class="certificate-issuer">Cisco Networking Academy</p>
+                <p class="certificate-description">
+                    Certification Cisco Certified Network Associate validant mes compétences fondamentaux en réseautique, configuration de périphériques réseau et résolution de problèmes de connectivité.
+                </p>
+                <div class="certificate-details">
+                    <span class="certificate-date"><i class="fas fa-calendar"></i> 2024</span>
+                    <span class="certificate-level"><i class="fas fa-award"></i> Associate</span>
+                </div>
+                <button class="btn btn-outline btn-certificate" onclick="viewCertificate('ccna')">
+                    <i class="fas fa-file-pdf"></i> Voir le PDF
+                </button>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Cisco Cybersecurity</h3>
+                <p class="certificate-issuer">Cisco Networking Academy</p>
+                <p class="certificate-description">
+                    Certification en cybersécurité couvrant la protection des réseaux, détection d'intrusions, et implémentation de mesures de sécurité pour les infrastructures informatiques.
+                </p>
+                <div class="certificate-details">
+                    <span class="certificate-date"><i class="fas fa-calendar"></i> 2024</span>
+                    <span class="certificate-level"><i class="fas fa-award"></i> Specialist</span>
+                </div>
+                <button class="btn btn-outline btn-certificate" onclick="viewCertificate('cybersecurity')">
+                    <i class="fas fa-file-pdf"></i> Voir le PDF
+                </button>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3>Cisco Cloud Essentials</h3>
+                <p class="certificate-issuer">Cisco Networking Academy</p>
+                <p class="certificate-description">
+                    Certification sur les fondamentaux du cloud computing, services cloud, virtualisation et déploiement d'applications dans les environnements cloud modernes.
+                </p>
+                <div class="certificate-details">
+                    <span class="certificate-date"><i class="fas fa-calendar"></i> 2023</span>
+                    <span class="certificate-level"><i class="fas fa-award"></i> Essentials</span>
+                </div>
+                <button class="btn btn-outline btn-certificate" onclick="viewCertificate('cloud')">
+                    <i class="fas fa-file-pdf"></i> Voir le PDF
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal pour afficher les certificats -->
+    <div id="certificateModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Contenu du certificat sera inséré ici -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; DJIOGAP NKENANG FRED KYLIAN. Tous droits réservés.</p>
+            <div class="footer-socials">
+                <a href="https://wa.me/+237681486806" target="_blank" class="btn-whatsapp">WHATSAPP</a>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+    <script>
+        function viewCertificate(type) {
+            const modal = document.getElementById('certificateModal');
+            const modalBody = document.getElementById('modal-body');
+            
+            const certificates = {
+                ccna: {
+                    title: 'Cisco CCNA Certification',
+                    pdf: 'cisco-ccna.pdf',
+                    description: 'Cisco Certified Network Associate - Certification complète en réseautique'
+                },
+                cybersecurity: {
+                    title: 'Cisco Cybersecurity Certification',
+                    pdf: 'cisco-cybersecurity.pdf',
+                    description: 'Cisco Cybersecurity Specialist - Certification en cybersécurité'
+                },
+                cloud: {
+                    title: 'Cisco Cloud Essentials Certification',
+                    pdf: 'cisco-cloud.pdf',
+                    description: 'Cisco Cloud Essentials - Certification sur les fondamentaux du cloud'
+                }
+            };
+            
+            const cert = certificates[type];
+            modalBody.innerHTML = `
+                <h2>${cert.title}</h2>
+                <div class="certificate-display">
+                    <div class="certificate-placeholder">
+                        <i class="fas fa-file-pdf certificate-icon-large"></i>
+                        <p>${cert.description}</p>
+                        <p><strong>Fichier:</strong> ${cert.pdf}</p>
+                        <p><em>Cliquez sur "Télécharger" pour ouvrir le certificat PDF</em></p>
+                    </div>
+                </div>
+                <div class="certificate-actions">
+                    <button class="btn btn-green" onclick="downloadCertificate('${type}')">
+                        <i class="fas fa-download"></i> Télécharger le PDF
+                    </button>
+                    <button class="btn btn-outline" onclick="shareCertificate('${type}')">
+                        <i class="fas fa-share"></i> Partager
+                    </button>
+                    <button class="btn btn-outline" onclick="printCertificate('${type}')">
+                        <i class="fas fa-print"></i> Imprimer
+                    </button>
+                </div>
+            `;
+            
+            modal.style.display = 'block';
+        }
+        
+        function closeModal() {
+            document.getElementById('certificateModal').style.display = 'none';
+        }
+        
+        function downloadCertificate(type) {
+            const certificates = {
+                ccna: 'cisco-ccna.pdf',
+                cybersecurity: 'cisco-cybersecurity.pdf',
+                cloud: 'cisco-cloud.pdf'
+            };
+            
+            const pdfFile = certificates[type];
+            
+            // Créer un lien de téléchargement temporaire
+            const link = document.createElement('a');
+            link.href = pdfFile;
+            link.download = pdfFile;
+            link.target = '_blank';
+            
+            // Simuler le téléchargement (remplacer par le vrai chemin du fichier)
+            if (pdfFile) {
+                alert(`Téléchargement du certificat: ${pdfFile}\n\nNote: Le fichier PDF doit être placé dans le même dossier que les fichiers HTML.`);
+                // Pour un vrai téléchargement, décommentez la ligne suivante et assurez-vous que les fichiers PDF existent:
+                // link.click();
+            }
+        }
+        
+        function shareCertificate(type) {
+            const certificates = {
+                ccna: 'Cisco CCNA',
+                cybersecurity: 'Cisco Cybersecurity',
+                cloud: 'Cisco Cloud Essentials'
+            };
+            
+            const certName = certificates[type];
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: `Certification ${certName}`,
+                    text: `Découvrez ma certification ${certName} - DJIOGAP NKENANG FRED KYLIAN`,
+                    url: window.location.href
+                });
+            } else {
+                // Copier le lien dans le presse-papiers
+                const dummy = document.createElement('input');
+                document.body.appendChild(dummy);
+                dummy.value = window.location.href;
+                dummy.select();
+                document.execCommand('copy');
+                document.body.removeChild(dummy);
+                alert('Lien de la page des certificats copié dans le presse-papiers!');
+            }
+        }
+        
+        function printCertificate(type) {
+            const certificates = {
+                ccna: 'Cisco CCNA Certification',
+                cybersecurity: 'Cisco Cybersecurity Certification',
+                cloud: 'Cisco Cloud Essentials Certification'
+            };
+            
+            const certName = certificates[type];
+            window.print();
+            alert(`Impression du certificat: ${certName}\n\nNote: Utilisez la fonction d'impression du navigateur pour imprimer la page.`);
+        }
+        
+        // Fermer la modal en cliquant en dehors
+        window.onclick = function(event) {
+            const modal = document.getElementById('certificateModal');
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+        
+        // Fermer avec la touche Échap
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
